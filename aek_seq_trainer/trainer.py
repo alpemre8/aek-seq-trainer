@@ -69,4 +69,5 @@ class SentimentTrainer:
         with torch.no_grad():
             logits = self.model(inputs)
             preds = torch.argmax(logits, dim=1)
-            return logits, preds
+        self.model.train()
+        return preds

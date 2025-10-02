@@ -4,7 +4,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="aek-seq-trainer",
-    version="0.1.1",
+    version="0.1.2",
     author="Alp Emre Karaahmet",
     author_email="alpemrekaraahmet@gmail.com",
     description="AI sequence trainer",
